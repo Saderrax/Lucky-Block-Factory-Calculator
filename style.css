@@ -55,3 +55,14 @@ button:hover {
   margin-top: 15px;
   font-size: 18px;
 }
+
+/* FIX SELECT DROPDOWN */
+select {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+select option {
+  background-color: #ffffff;
+  color: #000000;
+}
