@@ -1,0 +1,57 @@
+body {
+  background: #0f1220;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 420px;
+  margin: 40px auto;
+  background: #1a1f3c;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+label {
+  display: block;
+  margin: 10px 0;
+}
+
+select,
+input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border-radius: 6px;
+  border: none;
+}
+
+.mutations label {
+  margin: 6px 0;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  background: #6b7cff;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #5564ff;
+}
+
+.result {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 18px;
+}
